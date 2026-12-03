@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "nickname": "ShadowStrike",
+    "role": "Captain",
+    "rating": 2150,
+    "isActive": true
+  },
+  {
+    "id": 2,
+    "nickname": "Vortex",
+    "role": "Sniper",
+    "rating": 1980,
+    "isActive": true
+  },
+  {
+    "id": 3,
+    "nickname": "Echo",
+    "role": "Support",
+    "rating": 1740,
+    "isActive": false
+  }
+]
